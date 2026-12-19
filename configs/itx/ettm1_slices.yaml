@@ -1,0 +1,13 @@
+# Time-slice extension for iTransformer (PREREGISTRATION.md, section 5).
+# Slices follow the teammate's definition: p% of the windows of the full training part,
+# taken from the start, the middle or the end. Validation and test are unchanged.
+experiment: ettm1_slices
+csv: ETTm1.csv
+seq_len: 336
+pred_len: 192
+seeds: [42, 43, 44]
+grid:
+  - percents: [10, 40]
+    segments: [early, middle, late]
+model: {name: iTransformer, d_model: 192, e_layers: 1, n_heads: 4, d_ff: 192, dropout: 0.1}
+train: {lr: 0.003, weight_decay: 0.0001, gamma: 0.97, batch: 32, max_epochs: 100, patience: 10, eval_batch: 1024}

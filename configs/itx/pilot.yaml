@@ -1,0 +1,11 @@
+# Pilot: timing of the smallest and the largest core point, one seed.
+experiment: pilot
+csv: ETTm1.csv
+seq_len: 336
+pred_len: 192
+seeds: [42]
+grid:
+  - percents: [10, 100]
+    segments: [prefix]
+model: {name: iTransformer, d_model: 192, e_layers: 1, n_heads: 4, d_ff: 192, dropout: 0.1}
+train: {lr: 0.003, weight_decay: 0.0001, gamma: 0.97, batch: 32, max_epochs: 100, patience: 10, eval_batch: 1024}

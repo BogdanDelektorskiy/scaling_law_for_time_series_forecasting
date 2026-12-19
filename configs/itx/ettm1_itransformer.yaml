@@ -1,0 +1,13 @@
+# Core grid of part 2: iTransformer data scaling on ETTm1 (PREREGISTRATION.md, section 2).
+# Training fraction p = first p% of the training part, authors' formula (segment "prefix").
+experiment: ettm1_itransformer
+csv: ETTm1.csv
+seq_len: 336
+pred_len: 192
+seeds: [42, 43, 44]
+grid:
+  - percents: [10, 15, 20, 30, 40, 60, 80, 100]
+    segments: [prefix]
+# Same architecture and optimiser as the group's first run (notebooks/01_first_run.ipynb).
+model: {name: iTransformer, d_model: 192, e_layers: 1, n_heads: 4, d_ff: 192, dropout: 0.1}
+train: {lr: 0.003, weight_decay: 0.0001, gamma: 0.97, batch: 32, max_epochs: 100, patience: 10, eval_batch: 1024}
