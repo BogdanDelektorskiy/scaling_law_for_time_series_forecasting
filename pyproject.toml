@@ -1,0 +1,17 @@
+[project]
+name = "itx"
+version = "0.1.0"
+description = "Part 2 of the D7 reproduction: iTransformer data scaling and evaluation checks on ETTm1"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["itx*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest_tmp"
