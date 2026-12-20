@@ -1,0 +1,21 @@
+model,experiment,percent,segment,n,train_windows,mse_mean,mse_sd,mae_mean,mae_sd
+Added NLinear,time_slice,10,early,3,3403,0.377946,0.000862,0.397198,0.000637
+Added NLinear,time_slice,10,late,3,3403,0.356407,0.002123,0.383018,0.001943
+Added NLinear,time_slice,10,middle,3,3403,0.349690,0.002197,0.376123,0.002124
+Added NLinear,time_slice,40,early,3,13613,0.367158,0.002240,0.385531,0.001685
+Added NLinear,time_slice,40,late,3,13613,0.334756,0.000584,0.364876,0.000607
+Added NLinear,time_slice,40,middle,3,13613,0.348748,0.001737,0.374334,0.001258
+Author Linear,fraction,10,prefix,3,3403,0.375775,0.000126,0.395101,0.000062
+Author Linear,fraction,15,prefix,3,5104,0.367340,0.000083,0.388498,0.000045
+Author Linear,fraction,20,prefix,3,6806,0.363351,0.000210,0.385199,0.000199
+Author Linear,fraction,30,prefix,3,10209,0.364601,0.001726,0.383263,0.001227
+Author Linear,fraction,40,prefix,3,13613,0.366010,0.000271,0.384500,0.000330
+Author Linear,fraction,60,prefix,3,20419,0.358949,0.001592,0.379885,0.001526
+Author Linear,fraction,80,prefix,3,27226,0.342655,0.000425,0.368364,0.000105
+Author Linear,fraction,100,prefix,3,34033,0.338678,0.000710,0.365965,0.000946
+Author Linear,time_slice,10,early,3,3403,0.376034,0.000405,0.395408,0.000352
+Author Linear,time_slice,10,late,3,3403,0.350749,0.000115,0.377627,0.000102
+Author Linear,time_slice,10,middle,3,3403,0.348457,0.000861,0.373951,0.000836
+Author Linear,time_slice,40,early,3,13613,0.366753,0.002008,0.385009,0.001399
+Author Linear,time_slice,40,late,3,13613,0.330480,0.000890,0.360795,0.000781
+Author Linear,time_slice,40,middle,3,13613,0.346323,0.001886,0.371796,0.001466
